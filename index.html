@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Baby Games</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Main Menu -->
+  <div id="menu" class="screen active">
+    <h1>👶 Baby Games 🎮</h1>
+    <button onclick="showGame('memory')">Memory Game 🃏</button>
+    <button onclick="showGame('balloon')">Balloon Pop 🎈</button>
+    <button onclick="showGame('bubble')">Bubble Pop 🫧</button>
+  </div>
+
+  <!-- Memory Game -->
+  <div id="memory" class="screen">
+    <h2>Memory Card Game 🃏</h2>
+    <p>Score: <span id="memory-score">0</span></p>
+    <div id="memory-grid"></div>
+    <button onclick="startMemoryGame()">Start Game</button>
+    <button onclick="backToMenu()">⬅ Back</button>
+  </div>
+
+  <!-- Balloon Pop Game -->
+  <div id="balloon" class="screen">
+    <h2>🎈 Balloon Pop 🎈</h2>
+    <p>Score: <span id="balloon-score">0</span></p>
+    <div id="balloon-area"></div>
+    <button onclick="startBalloonGame()">Start Game</button>
+    <button onclick="backToMenu()">⬅ Back</button>
+  </div>
+
+  <!-- Bubble Pop Game -->
+  <div id="bubble" class="screen">
+    <h2>🫧 Bubble Pop 🫧</h2>
+    <p>Score: <span id="bubble-score">0</span></p>
+    <div id="bubble-area"></div>
+    <button onclick="startBubbleGame()">Start Game</button>
+    <button onclick="backToMenu()">⬅ Back</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
